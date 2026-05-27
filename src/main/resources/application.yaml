@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: ite3-spring-rest-api
